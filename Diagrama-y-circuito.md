@@ -33,3 +33,5 @@ Cada sensor fue simulado con un botón que representa su activación.
 ## Circuito
 
 El circuito en fisico utilizó el siguiente diagrama para la conexión.
+
+<img width="741" alt="Captura de pantalla 2025-04-07 a la(s) 10 58 35 a m" src="https://github.com/user-attachments/assets/9f3606e7-d0ae-4bf8-a2c7-84459462296a" />
