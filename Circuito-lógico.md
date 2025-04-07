@@ -1,1 +1,25 @@
-Aacaskj
+## Proceso de Diseño
+
+Para iniciar el diseño, se realizó un análisis lógico del comportamiento del sistema de acuerdo a la siguiente configuración de sensores:
+
+Sensor 1: Presente cuando hay líquido en el tanque (nivel básico).
+
+Sensor 2: Nivel mínimo aceptable.
+
+Sensor 3: Nivel de sobrecarga.
+
+Se definieron cinco estados posibles para las salidas:
+
+- Tanque con nivel correcto: Sensor 1 y 2 activos.
+
+- Tanque bajito: Solo Sensor 1 activo.
+
+- Tanque muy lleno: Sensores 1, 2 y 3 activos.
+
+- Tanque vacío: Ningún sensor activo.
+
+- Error de sensores: Combinaciones no válidas (por ejemplo, el Sensor 2 o 3 activos sin que lo estén los anteriores).
+
+## Diagrama Lógico
+
+Se utilizó un diagrama de compuertas lógicas AND y OR para entender mejor cómo deberían encenderse las salidas según la combinación de sensores. Este diagrama nos permitió identificar con claridad cuándo se cumplen las condiciones para cada estado, y especialmente cómo detectar errores de lectura (por ejemplo, cuando un sensor alto está activo sin que lo esté el inferior).
