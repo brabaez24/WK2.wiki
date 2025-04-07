@@ -23,3 +23,5 @@ Se definieron cinco estados posibles para las salidas:
 ## Diagrama Lógico
 
 Se utilizó un diagrama de compuertas lógicas AND y OR para entender mejor cómo deberían encenderse las salidas según la combinación de sensores. Este diagrama nos permitió identificar con claridad cuándo se cumplen las condiciones para cada estado, y especialmente cómo detectar errores de lectura (por ejemplo, cuando un sensor alto está activo sin que lo esté el inferior).
+
+![WhatsApp Image 2025-04-07 at 09 41 33](https://github.com/user-attachments/assets/00da49c7-4ba2-46de-8ea6-cff3a3d8f2c5)
